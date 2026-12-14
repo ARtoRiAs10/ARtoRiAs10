@@ -1,0 +1,99 @@
+<div align="center">
+
+# Gaurav Kumar 👋
+
+**Systems & AI Engineer — kernels, containers, LLM pipelines, full-stack apps**
+
+*I build low-level systems from scratch and production-grade AI/data platforms on top of them.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-ARtoRiAs10-181717?style=for-the-badge&logo=github)](https://github.com/ARtoRiAs10)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-ARtOrias11-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/ARtOrias11)
+![Profile views](https://komarev.com/ghpvc/?username=ARtoRiAs10&label=Profile%20views&style=for-the-badge)
+
+</div>
+
+---
+
+## 🧭 About
+
+- 🎓 CS engineer focused on **operating systems, distributed systems & applied AI**
+- 🛠️ Comfortable across the stack: **bare-metal x86 → C systems → FastAPI/Next.js → Terraform/AWS**
+- 🔬 Currently deep in: RAG systems, agent infrastructure, eBPF/containers, kernel development
+- 🌱 I learn by building from scratch — then hardening to production grade (tests, CI, security, benchmarks)
+- 📫 Reach me through GitHub — open an issue or discussion on any repo below
+
+## 🧰 Tech Arsenal
+
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+
+**Systems & Infra**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=flat&logo=qemu&logoColor=white)
+
+**AI / Data / Web**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1B?style=flat&logo=apachespark&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is | Live / Playground |
+|---|---|---|
+| [**Rag_system**](https://github.com/ARtoRiAs10/Rag_system) | Offline-first RAG service — TF-IDF retrieval, cited answers, OpenRouter free-tier LLMs, API-key auth + rate limiting | [🔴 Live demo (HF Spaces)](https://huggingface.co/spaces/ARtOrias11/rag-system) |
+| [**devflow**](https://github.com/ARtoRiAs10/devflow) | CI/CD platform: 2 FastAPI microservices + React UI on AWS ECS via Terraform (ALB/RDS/ECR/ClassWatch), OIDC deploys | [Streamlit playground](https://github.com/ARtoRiAs10/devflow/blob/main/devflow/streamlit_app.py) |
+| [**LLM-data-pipeline**](https://github.com/ARtoRiAs10/LLM-data-pipeline) | Kafka → Spark dedup/quality/tokenize/shard → DDP training, Airflow DAG, live dashboard | [Streamlit dashboard](https://github.com/ARtoRiAs10/LLM-data-pipeline/blob/main/llm-data-pipeline/dashboard/app.py) |
+| [**ai-sentiment-dashboard**](https://github.com/ARtoRiAs10/ai-sentiment-dashboard) | Real-time sentiment analytics — Next.js + FastAPI + OpenRouter, SSE live stream, Vercel-free deployment | [Streamlit playground](https://github.com/ARtoRiAs10/ai-sentiment-dashboard/blob/main/ai-sentiment-dashboard/streamlit_app.py) |
+| [**os_component_**](https://github.com/ARtoRiAs10/os_component_) | 14 low-level OS projects: TCP/IP stack, eBPF firewall, KV engine, seccomp sandbox, KVM, WASM runtime, container runtime… | [Playground](https://github.com/ARtoRiAs10/os_component_/blob/main/streamlit_app.py) |
+| [**os-writing**](https://github.com/ARtoRiAs10/os-writing) | Writing an OS from scratch, chapter by chapter (boot sector → protected mode → C kernel → drivers/FS → processes) | [Playground + boot screenshots](https://github.com/ARtoRiAs10/os-writing/blob/main/streamlit_app.py) |
+| [**practice**](https://github.com/ARtoRiAs10/practice) | Production-grade DSA library + CLI (17 algorithms, ~97% test coverage, benchmarked) | [Streamlit playground](https://github.com/ARtoRiAs10/practice/blob/main/streamlit_app.py) |
+| [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker) | Agentic GitHub-repo caretaker: README/triage/deps bots + a read-only production scanner that audits any repo | — |
+
+## 🏗️ How I work
+
+Every project ships the same way — **production grade, not just "it runs on my machine"**:
+
+- ✅ TDD + BDD test suites with coverage gates (85–97% across repos)
+- ✅ CI/CD: lint → test → security scans (pip-audit, bandit, Trivy, npm audit) → container builds
+- ✅ OWASP checklists, auth (JWT/API-key), rate limiting, secrets via env/Secrets Manager only
+- ✅ Benchmarks before/after every upgrade — no claimed speedups without numbers
+- ✅ Infrastructure as code (Terraform/AWS ECS, Docker/Compose), OIDC deploys — no static cloud keys
+- ✅ GPL-3.0 practicing: free, copyleft, learn-in-the-open
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ARtoRiAs10&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARtoRiAs10&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+## 🐍 Contribution snake
+
+<p align="center"><i>Consistency compounds — small commits, every day.</i></p>
+
+---
+
+<div align="center">
+
+**"Understand it from the metal up, then ship it like it matters."**
+
+⭐ Star something if it helped you learn — issues & PRs welcome everywhere.
+
+</div>
