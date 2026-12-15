@@ -1,4 +1,8 @@
 <div align="center">
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Animated terminal: Gaurav Kumar — systems &amp; AI engineer" width="920">
+</p>
+
 
 # Gaurav Kumar 👋
 
@@ -18,7 +22,7 @@
 
 - 🎓 CS engineer focused on **operating systems, distributed systems & applied AI**
 - 🛠️ Comfortable across the stack: **bare-metal x86 → C systems → FastAPI/Next.js → Terraform/AWS**
-- 🔬 Currently deep in: RAG systems, agent infrastructure, eBPF/containers, kernel development
+- 🔬 Currently deep in: RAG systems, agent infrastructure (MCP, multi-agent), Kubernetes/GitOps, eBPF/containers, kernel development
 - 🌱 I learn by building from scratch — then hardening to production grade (tests, CI, security, benchmarks)
 - 📫 Reach me through GitHub — open an issue or discussion on any repo below
 
@@ -31,6 +35,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 
 **Systems & Infra**
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
@@ -64,7 +69,25 @@
 | [**os_component_**](https://github.com/ARtoRiAs10/os_component_) | 14 low-level OS projects: TCP/IP stack, eBPF firewall, KV engine, seccomp sandbox, KVM, WASM runtime, container runtime… | [Playground](https://github.com/ARtoRiAs10/os_component_/blob/main/streamlit_app.py) |
 | [**os-writing**](https://github.com/ARtoRiAs10/os-writing) | Writing an OS from scratch, chapter by chapter (boot sector → protected mode → C kernel → drivers/FS → processes) | [Playground + boot screenshots](https://github.com/ARtoRiAs10/os-writing/blob/main/streamlit_app.py) |
 | [**practice**](https://github.com/ARtoRiAs10/practice) | Production-grade DSA library + CLI (17 algorithms, ~97% test coverage, benchmarked) | [Streamlit playground](https://github.com/ARtoRiAs10/practice/blob/main/streamlit_app.py) |
+| [**data_science_project-1**](https://github.com/ARtoRiAs10/data_science_project-1) | 15 beginner→professional DS projects (EDA→evaluation gates), each with executed notebook + Streamlit dashboard view | [Notebooks](https://github.com/ARtoRiAs10/data_science_project-1/tree/main/notebooks) |
+| [**Ai-Code-Assistant**](https://github.com/ARtoRiAs10/Ai-Code-Assistant) | Chat-with-your-code AI (Next.js + FastAPI + free OpenRouter models), layered backend architecture, 90% coverage | — |
+| [**ML_OPS_practice**](https://github.com/ARtoRiAs10/ML_OPS_practice) | Full MLOps loop: seeded train→gate→checksum registry→serve→drift, churn/regression/anomaly examples + 8 standard tutorials | — |
+| [**Rust_practice**](https://github.com/ARtoRiAs10/Rust_practice) | Rust Book topic-by-topic (`practice/ch01…ch20`, 50 code files) + std-only text toolkit, 47.4× HashMap benchmark | — |
+| [**DFS**](https://github.com/ARtoRiAs10/DFS) | Distributed file system in Go (gRPC master/worker) — downloads fixed end-to-end, compose stack | — |
+| [**kubernetes_practice**](https://github.com/ARtoRiAs10/kubernetes_practice) | Production-shaped K8s: hardened manifests, Kustomize + Helm, GitOps/canary, 8 real-world drills | — |
+| [**mcp_server_practice**](https://github.com/ARtoRiAs10/mcp_server_practice) | Hand-written MCP server (JSON-RPC/stdio + HTTP), 13 tools + plugin system for your own tools | — |
+| [**Langchain__**](https://github.com/ARtoRiAs10/Langchain__) | LangChain lessons 01–10 (basic→advanced) + basic QA + production RAG service with eval gate | — |
+| [**Json-parser**](https://github.com/ARtoRiAs10/Json-parser) | C JSON parser hardened against the stdlib oracle (exponents, empty arrays, trailing commas, leading zeros) | — |
 | [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker) | Agentic GitHub-repo caretaker: README/triage/deps bots + a read-only production scanner that audits any repo | — |
+
+## 🎮 Games & simulations
+
+| Project | What it is |
+|---|---|
+| [**space-invaders**](https://github.com/ARtoRiAs10/space-invaders) | Arcade space-shooter built from scratch |
+| [**Webots-obstacle-fsm**](https://github.com/ARtoRiAs10/Webots-obstacle-fsm-) | Robot obstacle avoidance as an explicit finite-state machine in Webots |
+| [**Real-Time_Control_System**](https://github.com/ARtoRiAs10/Real-Time_Control_System) | 9 real-time control simulations (RTOS flight control, FPGA motor control, CAN diagnostics, Kalman navigation, BMS…) with dashboards |
+| [**lingo**](https://github.com/ARtoRiAs10/lingo) | Duolingo-style language learning (Next.js 14 + Drizzle + Clerk): hearts, XP, streaks, shop |
 
 ## 🏗️ How I work
 
@@ -87,6 +110,7 @@ Every project ships the same way — **production grade, not just "it runs on my
 ## 🐍 Contribution snake
 
 <p align="center"><i>Consistency compounds — small commits, every day.</i></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ARtoRiAs10/ARtoRiAs10/output/github-contribution-grid-snake.svg" alt="Contribution snake eating my GitHub contribution graph"></p>
 
 ---
 

@@ -1,0 +1,23 @@
+name: Generate contribution snake
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: crazy-max/ghaction-github-contribution-grid-snake@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-contribution-grid-snake/git-user-config@v3
+      - uses: crazy-max/ghaction-github-contribution-grid-snake/output@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
