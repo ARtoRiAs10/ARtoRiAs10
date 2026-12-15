@@ -80,6 +80,49 @@
 | [**Json-parser**](https://github.com/ARtoRiAs10/Json-parser) | C JSON parser hardened against the stdlib oracle (exponents, empty arrays, trailing commas, leading zeros) | — |
 | [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker) | Agentic GitHub-repo caretaker: README/triage/deps bots + a read-only production scanner that audits any repo | — |
 
+<!-- 3D SHOWCASE START -->
+## 🏎️ 3D design & motion — racing, rings and blue flames
+
+Original animated studies drawn in code (Python + PIL — every frame generated, no game assets):
+
+<p align="center">
+  <img src="./assets/racing-3d.gif" alt="Animated midnight racing car speeding along a dusk road" width="31%">
+  <img src="./assets/elden-ring-3d.gif" alt="Animated golden ring glowing above a dark landscape" width="31%">
+  <img src="./assets/artorias-3d.gif" alt="Animated blue-flame knight silhouette among ruined pillars" width="31%">
+</p>
+
+| Study | Craft notes |
+|---|---|
+| 🏁 **Midnight GP** (`assets/racing-3d.gif`) | Parallax mountains, dashed-road scroll, rotating wheel spokes, speed lines, dusk gradient sky |
+| 💍 **The Golden Ring** (`assets/elden-ring-3d.gif`) | Rotating arc segments, rising ember motes, silhouetted tree of light |
+| ⚔️ **The Blue-Flame Knight** (`assets/artorias-3d.gif`) | Flickering greatsword flames, drifting mist wisps, ruined-pillar scene |
+
+Related builds: [**2dTo3D**](https://github.com/ARtoRiAs10/2dTo3D) (2D→3D generation) · [**space-invaders**](https://github.com/ARtoRiAs10/space-invaders) (arcade shooter from scratch) · [**Webots-obstacle-fsm-**](https://github.com/ARtoRiAs10/Webots-obstacle-fsm-) (robot FSM in a 3D simulator) · [**Real-Time_Control_System**](https://github.com/ARtoRiAs10/Real-Time_Control_System) (3D-ish control simulations with dashboards)
+
+> Fan-inspired original art made for fun — not game assets, not affiliated with any studio.
+<!-- 3D SHOWCASE END -->
+
+<!-- TOP REPOS START -->
+## ⭐ Top repositories — by community signal
+
+Auto-ranked from the GitHub API (stars → forks → most recently pushed), refreshed by `scripts/update_profile_readme.py`:
+
+| Repository | Signal | Language | Last push | What it is |
+|---|---|---|---|---|
+| [**lingo**](https://github.com/ARtoRiAs10/lingo) | ⭐ 2 · 🍴 0 | TypeScript | 2026-12-13 | A Duolingo-inspired language learning platform built with Next.js 14, TypeScript, Drizzle ORM,  |
+| [**DeployHub**](https://github.com/ARtoRiAs10/DeployHub) | ⭐ 2 · 🍴 0 | JavaScript | 2026-05-25 | A full-stack deployment platform similar to Vercel. Deploy GitHub repos or ZIP files to S3 with |
+| [**OpenDocs**](https://github.com/ARtoRiAs10/OpenDocs) | ⭐ 2 · 🍴 0 | TypeScript | 2026-05-10 | A full-stack, real-time collaborative document editor built with Next.js, React, TypeScript, Co |
+| [**finance-dashboard**](https://github.com/ARtoRiAs10/finance-dashboard) | ⭐ 1 · 🍴 0 | TypeScript | 2026-12-15 | A modern, responsive financial analytics dashboard built with Next.js and TypeScript. Track you |
+| [**Json-parser**](https://github.com/ARtoRiAs10/Json-parser) | ⭐ 1 · 🍴 0 | C | 2026-12-15 | — |
+| [**velox-ai**](https://github.com/ARtoRiAs10/velox-ai) | ⭐ 1 · 🍴 0 | C | 2026-12-09 | Lightweight OpenAI-compatible LLM reverse proxy in C11 with SSE failover, exact-match cache, to |
+| [**tdd-bdd-final-project**](https://github.com/ARtoRiAs10/tdd-bdd-final-project) | ⭐ 1 · 🍴 0 | Python | 2026-04-08 | For TDD/BDD |
+| [**Learnify**](https://github.com/ARtoRiAs10/Learnify) | ⭐ 1 · 🍴 0 | TypeScript | 2026-04-05 | 🧠 Learnify AI – AI-Powered Learning Assistant  Transform any YouTube video or PDF into an inter |
+| [**CareerAI**](https://github.com/ARtoRiAs10/CareerAI) | ⭐ 1 · 🍴 0 | JavaScript | 2026-04-03 | Full-stack application that uses AI (via OpenRouter) to recommend jobs and generate tailored co |
+| [**EcomShop**](https://github.com/ARtoRiAs10/EcomShop) | ⭐ 1 · 🍴 0 | TypeScript | 2026-03-17 | A full-stack customer support chatbot for e-commerce, built with Next.js (frontend), Spring Boo |
+
+_More in [Featured Projects](#-featured-projects) above — hands-on, test-gated builds across systems, AI and the web._
+<!-- TOP REPOS END -->
+
 ## 🎮 Games & simulations
 
 | Project | What it is |
