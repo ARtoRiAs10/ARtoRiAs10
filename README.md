@@ -12,6 +12,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-ARtoRiAs10-181717?style=for-the-badge&logo=github)](https://github.com/ARtoRiAs10)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-ARtOrias11-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/ARtOrias11)
+[![Kaggle](https://img.shields.io/badge/Kaggle-artorias12-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/artorias12)
 ![Profile views](https://komarev.com/ghpvc/?username=ARtoRiAs10&label=Profile%20views&style=for-the-badge)
 
 </div>
@@ -36,7 +37,7 @@
 - 🔬 Currently deep in: RAG systems, agent infrastructure (MCP, multi-agent), Kubernetes/GitOps, eBPF/containers, kernel development
 - 🌱 I learn by building from scratch — then hardening to production grade (tests, CI, security, benchmarks)
 - 🏆 Hackathon winner — MeloSynthiaAI team project (16 contributions)
-- 📫 Reach me: open an issue/discussion on any repo below · [Hugging Face](https://huggingface.co/ARtOrias11) · notes site: [artorias10.github.io/my_notes](https://artorias10.github.io/my_notes/)
+- 📫 Reach me: open an issue/discussion on any repo below · [Hugging Face](https://huggingface.co/ARtOrias11) · [Kaggle](https://www.kaggle.com/artorias12) · notes site: [artorias10.github.io/my_notes](https://artorias10.github.io/my_notes/)
 
 <!-- ASK START -->
 **💬 Ask me about:** `kernels & containers` · `RAG / LLM pipelines` · `Terraform & Kubernetes` · `3D motion studies` · `building from scratch, then hardening`
