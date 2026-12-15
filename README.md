@@ -35,6 +35,7 @@
 - 🛠️ Comfortable across the stack: **bare-metal x86 → C systems → FastAPI/Next.js → Terraform/AWS**
 - 🔬 Currently deep in: RAG systems, agent infrastructure (MCP, multi-agent), Kubernetes/GitOps, eBPF/containers, kernel development
 - 🌱 I learn by building from scratch — then hardening to production grade (tests, CI, security, benchmarks)
+- 🏆 Hackathon winner — MeloSynthiaAI team project (16 contributions)
 - 📫 Reach me: open an issue/discussion on any repo below · [Hugging Face](https://huggingface.co/ARtOrias11) · notes site: [artorias10.github.io/my_notes](https://artorias10.github.io/my_notes/)
 
 <!-- ASK START -->
