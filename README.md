@@ -18,6 +18,17 @@
 
 ---
 
+<!-- TOC START -->
+<details>
+<summary><b>📑 Contents</b> — jump to a section</summary>
+
+- [🧭 About](#-about) · [🧰 Tech Arsenal](#-tech-arsenal) · [🚀 Featured Projects](#-featured-projects)
+- [🏎️ 3D design & motion](#️-3d-design--motion--racing-rings-and-blue-flames) · [⭐ Top repositories](#-top-repositories--by-community-signal)
+- [🎮 Games & simulations](#-games--simulations) · [🏗️ How I work](#️-how-i-work) · [📊 GitHub stats](#-github-stats)
+
+</details>
+<!-- TOC END -->
+
 ## 🧭 About
 
 - 🎓 CS engineer focused on **operating systems, distributed systems & applied AI**
@@ -25,6 +36,10 @@
 - 🔬 Currently deep in: RAG systems, agent infrastructure (MCP, multi-agent), Kubernetes/GitOps, eBPF/containers, kernel development
 - 🌱 I learn by building from scratch — then hardening to production grade (tests, CI, security, benchmarks)
 - 📫 Reach me through GitHub — open an issue or discussion on any repo below
+
+<!-- ASK START -->
+**💬 Ask me about:** `kernels & containers` · `RAG / LLM pipelines` · `Terraform & Kubernetes` · `3D motion studies` · `building from scratch, then hardening`
+<!-- ASK END -->
 
 ## 🧰 Tech Arsenal
 
@@ -79,6 +94,17 @@
 | [**Langchain__**](https://github.com/ARtoRiAs10/Langchain__) | LangChain lessons 01–10 (basic→advanced) + basic QA + production RAG service with eval gate | — |
 | [**Json-parser**](https://github.com/ARtoRiAs10/Json-parser) | C JSON parser hardened against the stdlib oracle (exponents, empty arrays, trailing commas, leading zeros) | — |
 | [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker) | Agentic GitHub-repo caretaker: README/triage/deps bots + a read-only production scanner that audits any repo | — |
+
+<!-- PRACTICE PROGRAMME START -->
+## 📚 Practice programme — 38 complete curricula
+
+654 lessons across 38 repos (languages, systems, infra, data & AI) — each with detailed docs, runnable code,
+5-part assignments, Top-50 interview Q&A (1,900 questions), cheat sheets, flashcards and mock-quiz runners.
+
+🌐 Combined docs website: [**my_notes — Practice Docs**](https://github.com/ARtoRiAs10/my_notes) (one deployable site, a page per project) ·
+🛠️ Generator & audit trail: [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker)
+
+<!-- PRACTICE PROGRAMME END -->
 
 <!-- 3D SHOWCASE START -->
 ## 🏎️ 3D design & motion — racing, rings and blue flames
@@ -150,6 +176,12 @@ Every project ships the same way — **production grade, not just "it runs on my
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARtoRiAs10&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
+<!-- STREAK START -->
+<p align="center">
+  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=ARtoRiAs10&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+<!-- STREAK END -->
+
 ## 🐍 Contribution snake
 
 <p align="center"><i>Consistency compounds — small commits, every day.</i></p>
@@ -158,6 +190,12 @@ Every project ships the same way — **production grade, not just "it runs on my
 ---
 
 <div align="center">
+
+<!-- CAPSULE START -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&text=BUILD%20FROM%20SCRATCH%20-%20SHIP%20LIKE%20IT%20MATTERS&fontSize=16&fontColor=ffffff" alt="" />
+</p>
+<!-- CAPSULE END -->
 
 **"Understand it from the metal up, then ship it like it matters."**
 
