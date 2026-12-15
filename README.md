@@ -35,7 +35,7 @@
 - 🛠️ Comfortable across the stack: **bare-metal x86 → C systems → FastAPI/Next.js → Terraform/AWS**
 - 🔬 Currently deep in: RAG systems, agent infrastructure (MCP, multi-agent), Kubernetes/GitOps, eBPF/containers, kernel development
 - 🌱 I learn by building from scratch — then hardening to production grade (tests, CI, security, benchmarks)
-- 📫 Reach me through GitHub — open an issue or discussion on any repo below
+- 📫 Reach me: open an issue/discussion on any repo below · [Hugging Face](https://huggingface.co/ARtOrias11) · notes site: [artorias10.github.io/my_notes](https://artorias10.github.io/my_notes/)
 
 <!-- ASK START -->
 **💬 Ask me about:** `kernels & containers` · `RAG / LLM pipelines` · `Terraform & Kubernetes` · `3D motion studies` · `building from scratch, then hardening`
@@ -93,7 +93,7 @@
 | [**mcp_server_practice**](https://github.com/ARtoRiAs10/mcp_server_practice) | Hand-written MCP server (JSON-RPC/stdio + HTTP), 13 tools + plugin system for your own tools | — |
 | [**Langchain__**](https://github.com/ARtoRiAs10/Langchain__) | LangChain lessons 01–10 (basic→advanced) + basic QA + production RAG service with eval gate | — |
 | [**Json-parser**](https://github.com/ARtoRiAs10/Json-parser) | C JSON parser hardened against the stdlib oracle (exponents, empty arrays, trailing commas, leading zeros) | — |
-| [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker) | Agentic GitHub-repo caretaker: README/triage/deps bots + a read-only production scanner that audits any repo | — |
+| [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker) | Agentic GitHub-repo caretaker: README/triage/deps bots + a read-only production scanner that audits any repo | [📚 Notes site](https://artorias10.github.io/my_notes/) |
 
 <!-- PRACTICE PROGRAMME START -->
 ## 📚 Practice programme — 38 complete curricula
@@ -101,7 +101,7 @@
 654 lessons across 38 repos (languages, systems, infra, data & AI) — each with detailed docs, runnable code,
 5-part assignments, Top-50 interview Q&A (1,900 questions), cheat sheets, flashcards and mock-quiz runners.
 
-🌐 Combined docs website: [**my_notes — Practice Docs**](https://github.com/ARtoRiAs10/my_notes) (one deployable site, a page per project) ·
+🌐 Combined docs website: [**my_notes — Practice Docs**](https://github.com/ARtoRiAs10/my_notes) (one deployable site, a page per project — [live](https://artorias10.github.io/my_notes/)) ·
 🛠️ Generator & audit trail: [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker)
 
 <!-- PRACTICE PROGRAMME END -->
