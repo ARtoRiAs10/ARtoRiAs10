@@ -83,15 +83,8 @@
 | [**ai-sentiment-dashboard**](https://github.com/ARtoRiAs10/ai-sentiment-dashboard) | Real-time sentiment analytics — Next.js + FastAPI + OpenRouter, SSE live stream, Vercel-free deployment | [Streamlit playground](https://github.com/ARtoRiAs10/ai-sentiment-dashboard/blob/main/ai-sentiment-dashboard/streamlit_app.py) |
 | [**os_component_**](https://github.com/ARtoRiAs10/os_component_) | 14 low-level OS projects: TCP/IP stack, eBPF firewall, KV engine, seccomp sandbox, KVM, WASM runtime, container runtime… | [Playground](https://github.com/ARtoRiAs10/os_component_/blob/main/streamlit_app.py) |
 | [**os-writing**](https://github.com/ARtoRiAs10/os-writing) | Writing an OS from scratch, chapter by chapter (boot sector → protected mode → C kernel → drivers/FS → processes) | [Playground + boot screenshots](https://github.com/ARtoRiAs10/os-writing/blob/main/streamlit_app.py) |
-| [**practice**](https://github.com/ARtoRiAs10/practice) | Production-grade DSA library + CLI (17 algorithms, ~97% test coverage, benchmarked) | [Streamlit playground](https://github.com/ARtoRiAs10/practice/blob/main/streamlit_app.py) |
-| [**data_science_project-1**](https://github.com/ARtoRiAs10/data_science_project-1) | 15 beginner→professional DS projects (EDA→evaluation gates), each with executed notebook + Streamlit dashboard view | [Notebooks](https://github.com/ARtoRiAs10/data_science_project-1/tree/main/notebooks) |
 | [**Ai-Code-Assistant**](https://github.com/ARtoRiAs10/Ai-Code-Assistant) | Chat-with-your-code AI (Next.js + FastAPI + free OpenRouter models), layered backend architecture, 90% coverage | — |
-| [**ML_OPS_practice**](https://github.com/ARtoRiAs10/ML_OPS_practice) | Full MLOps loop: seeded train→gate→checksum registry→serve→drift, churn/regression/anomaly examples + 8 standard tutorials | — |
-| [**Rust_practice**](https://github.com/ARtoRiAs10/Rust_practice) | Rust Book topic-by-topic (`practice/ch01…ch20`, 50 code files) + std-only text toolkit, 47.4× HashMap benchmark | — |
 | [**DFS**](https://github.com/ARtoRiAs10/DFS) | Distributed file system in Go (gRPC master/worker) — downloads fixed end-to-end, compose stack | — |
-| [**kubernetes_practice**](https://github.com/ARtoRiAs10/kubernetes_practice) | Production-shaped K8s: hardened manifests, Kustomize + Helm, GitOps/canary, 8 real-world drills | — |
-| [**mcp_server_practice**](https://github.com/ARtoRiAs10/mcp_server_practice) | Hand-written MCP server (JSON-RPC/stdio + HTTP), 13 tools + plugin system for your own tools | — |
-| [**Langchain__**](https://github.com/ARtoRiAs10/Langchain__) | LangChain lessons 01–10 (basic→advanced) + basic QA + production RAG service with eval gate | — |
 | [**Json-parser**](https://github.com/ARtoRiAs10/Json-parser) | C JSON parser hardened against the stdlib oracle (exponents, empty arrays, trailing commas, leading zeros) | — |
 | [**Git_care_Taker**](https://github.com/ARtoRiAs10/Git_care_Taker) | Agentic GitHub-repo caretaker: README/triage/deps bots + a read-only production scanner that audits any repo | [📚 Notes site](https://artorias10.github.io/my_notes/) |
 
