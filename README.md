@@ -23,8 +23,9 @@
 <details>
 <summary><b>📑 Contents</b> — jump to a section</summary>
 
-- [🧭 About](#-about) · [🧰 Tech Arsenal](#-tech-arsenal) · [🚀 Featured Projects](#-featured-projects)
-- [🏎️ 3D design & motion](#️-3d-design--motion--racing-rings-and-blue-flames) · [⭐ Top repositories](#-top-repositories--by-community-signal)
+- [🧭 About](#-about) · [🌌 Space 3D Gallery](#-space--rust-3d-gallery) · [🧰 Tech Arsenal](#-tech-arsenal)
+- [🚀 Featured Projects](#-featured-projects) · [🎨 3D design & motion](#️-3d-design--motion--racing-rings-and-blue-flames)
+- [⭐ Top repositories](#-top-repositories--by-community-signal) · [🎮 Games & simulations](#-games--simulations) · [📊 GitHub stats](#-github-stats)
 - [🎮 Games & simulations](#-games--simulations) · [🏗️ How I work](#️-how-i-work) · [📊 GitHub stats](#-github-stats)
 
 </details>
@@ -42,6 +43,31 @@
 <!-- ASK START -->
 **💬 Ask me about:** `kernels & containers` · `RAG / LLM pipelines` · `Terraform & Kubernetes` · `3D motion studies` · `building from scratch, then hardening`
 <!-- ASK END -->
+
+<!-- SPACE GALLERY START -->
+## 🌌 Space & Rust 3D gallery
+
+Original procedural space art — every GIF below is generated frame-by-frame in Python/Pillow from scratch
+(no game assets, no stock footage). Built with a **Rust-orange / deep-space** palette, 3D-style shading,
+parallax starfields and an arcade-game HUD.
+
+<p align="center">
+  <img src="./assets/space-rings-3d.gif" alt="3D ringed planet with glowing nebula and orbiting moon" width="48%">
+  <img src="./assets/rust-orbital-3d.gif" alt="Rust-orange orbital cargo station with rotating gear ring and solar panels" width="48%">
+</p>
+<p align="center">
+  <img src="./assets/space-shooter-game.gif" alt="Game-style space shooter with lasers, asteroids and Rust-edition HUD" width="65%">
+</p>
+
+| Study | 3D / game craft notes |
+|---|---|
+| 🪐 **Ringed World** (`assets/space-rings-3d.gif`) | Terminator-shaded sphere, translucent orbital rings (back/front depth split), animated nebula, orbiting moon and parallax comet |
+| 🦀 **Rust Orbital Station** (`assets/rust-orbital-3d.gif`) | Isometric wireframe station, rotating Rust-inspired gear ring, solar-panel grids, engine flame pulse, cargo-ship orbit and CRT HUD |
+| 🎮 **Space Shooter — Rust Edition** (`assets/space-shooter-game.gif`) | Playable-scene look: player ship with thruster glow, laser volleys, rotating asteroid field, enemy fighters, HUD score/shield/wave bars |
+| ⚡ **Provenance** | `scripts/generate_space_gifs.py` — deterministic procedural renderer (change the seed, get a new galaxy) |
+
+> Space art is original fan-inspired procedural work made for fun — not affiliated with any studio or engine.
+<!-- SPACE GALLERY END -->
 
 ## 🧰 Tech Arsenal
 
@@ -102,7 +128,7 @@
 <!-- PRACTICE PROGRAMME END -->
 
 <!-- 3D SHOWCASE START -->
-## 🏎️ 3D design & motion — racing, rings and blue flames
+## 🎨 3D design & motion — racing, rings and blue flames
 
 Original animated studies drawn in code (Python + PIL — every frame generated, no game assets):
 
